@@ -25,11 +25,11 @@ Next Steps
 
 To get started with the project, check the other wiki sections:
 
-[[text](url)](https://github.com/GeraldOpitz/Flask-App-User-Manager/wiki/Architecture)
+[Architecture](https://github.com/GeraldOpitz/Flask-App-User-Manager/wiki/Architecture)
  – Project components and data model
 
-Development Guide
+[Development Guide](https://github.com/GeraldOpitz/Flask-App-User-Manager/wiki/Development‐Guide)
  – Setup, coding conventions, workflow
 
-Getting Started
+[Getting Started](https://github.com/GeraldOpitz/Flask-App-User-Manager/wiki/Getting‐Started)
  – Quick steps to run the app locally
