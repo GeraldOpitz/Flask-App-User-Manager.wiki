@@ -1,40 +1,35 @@
 User Manager
 
-Welcome to the User Manager project!
+User Manager is a simple web application built with Flask to manage users in a SQLite database.
+It’s designed as a practical example of a basic CRUD system in Python.
 
-This is a lightweight web application built with Flask, designed to help you manage users through a simple interface. The project is ideal for learning how to implement a basic CRUD (Create, Read, Update, Delete) system in Python.
+Why This Project Exists
 
-Purpose
+Learn how to structure a Flask application
 
-The main goal of this project is to provide a hands-on example of:
+Practice database interactions with SQLAlchemy
 
-Structuring a Flask application
+See how dynamic HTML templates are rendered with Jinja2
 
-Using SQLAlchemy for database interactions
+Understand basic web app patterns without unnecessary complexity
 
-Creating and rendering dynamic HTML templates
+Who Should Explore
 
-Managing users in a persistent SQLite database
+New contributors looking for a small, readable project
 
-Whether you are a beginner or exploring Flask for a small project, Flask App User Manager serves as a clear reference for building a web app from scratch.
+Developers learning Flask and web app fundamentals
 
-Who Should Read This Wiki
+Anyone interested in CRUD apps as a learning resource
 
-New contributors: Learn how the app is structured and get started quickly.
+Next Steps
 
-Developers learning Flask: Understand routing, models, and template rendering.
+To get started with the project, check the other wiki sections:
 
-Anyone interested in CRUD apps: Explore a minimal yet complete example.
-
-Navigation
-
-Start by exploring the other wiki sections:
-
-Architecture
- – Understand the project components and data model
+[[text](url)](https://github.com/GeraldOpitz/Flask-App-User-Manager/wiki/Architecture)
+ – Project components and data model
 
 Development Guide
- – Learn setup, conventions, and workflow
+ – Setup, coding conventions, workflow
 
 Getting Started
  – Quick steps to run the app locally
