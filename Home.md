@@ -1,48 +1,40 @@
 User Manager
 
-A simple Flask-based web application for managing users.
-This project demonstrates how to implement a basic CRUD (Create, Read, Update, Delete) system using Flask and SQLAlchemy.
+Welcome to the User Manager project!
 
-📖 Overview
+This is a lightweight web application built with Flask, designed to help you manage users through a simple interface. The project is ideal for learning how to implement a basic CRUD (Create, Read, Update, Delete) system in Python.
 
-The User Manager app allows you to view, add, and manage users stored in a local SQLite database.
-It’s designed as a lightweight project for learning Flask architecture, database models, and basic routing.
+Purpose
 
-🚀 Key Features
+The main goal of this project is to provide a hands-on example of:
 
-Flask-based backend using Flask-SQLAlchemy
+Structuring a Flask application
 
-User model with id, name, email, and role
+Using SQLAlchemy for database interactions
 
-SQLite database (users.db)
+Creating and rendering dynamic HTML templates
 
-Dynamic HTML templates rendered with Jinja2
+Managing users in a persistent SQLite database
 
-Modular code ready for extension (e.g., add, edit, delete routes)
+Whether you are a beginner or exploring Flask for a small project, Flask App User Manager serves as a clear reference for building a web app from scratch.
 
-📂 Related Pages
+Who Should Read This Wiki
+
+New contributors: Learn how the app is structured and get started quickly.
+
+Developers learning Flask: Understand routing, models, and template rendering.
+
+Anyone interested in CRUD apps: Explore a minimal yet complete example.
+
+Navigation
+
+Start by exploring the other wiki sections:
 
 Architecture
- – Explanation of project structure and components
+ – Understand the project components and data model
 
 Development Guide
- – Setup, configuration, and coding conventions
+ – Learn setup, conventions, and workflow
 
 Getting Started
- – Steps to run the project locally
-
-🧩 Technologies Used
-
-Python 3.x
-
-Flask
-
-Flask-SQLAlchemy
-
-Jinja2
-
-SQLite
-
-👥 Authors
-
-Your Name – Project creator and developer
+ – Quick steps to run the app locally
