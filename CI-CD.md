@@ -12,8 +12,10 @@ The project includes a `setup.sh` script that automates the development environm
 
 The `setup.sh` script performs the following steps:
 
+```bash
 #!/bin/bash
 set -e
+```
 
 ## 1. Create a Virtual Environment
 
