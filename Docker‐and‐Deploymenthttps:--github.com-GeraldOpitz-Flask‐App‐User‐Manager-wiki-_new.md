@@ -8,18 +8,18 @@ You can run the **User Manager** app using Docker and Docker Compose with just a
 
 Make sure you have **Docker** and **Docker Compose** installed, then run:
 
-bash
+'''bash
 docker-compose up --build
-
+'''bash
 This will:
 
-Build the Docker image from the Dockerfile
+* Build the Docker image from the Dockerfile
 
-Start the web service defined in docker-compose.yml
+* Start the web service defined in docker-compose.yml
 
-Map port 5000 on your host to port 5000 in the container
+* Map port 5000 on your host to port 5000 in the container
 
-Mount the project folder for live code updates
+* Mount the project folder for live code updates
 
 ## 2. Access the App
 
@@ -39,10 +39,3 @@ docker-compose down
 
 This stops and removes the container.
 
-## 4. Notes
-
-The Dockerfile uses Python 3.10-slim and installs dependencies from requirements.txt
-
-The project directory is mounted inside the container (.:/app) for easy development
-
-Any changes in the source code will be reflected immediately without rebuilding the image
