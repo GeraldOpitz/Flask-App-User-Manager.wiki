@@ -10,7 +10,7 @@ Make sure you have **Docker** and **Docker Compose** installed, then run:
 
 '''bash
 docker-compose up --build
-'''bash
+
 This will:
 
 * Build the Docker image from the Dockerfile
