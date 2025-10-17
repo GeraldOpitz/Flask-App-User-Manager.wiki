@@ -95,7 +95,7 @@ Ensures the application environment is consistent for development and CI/CD pipe
 
 This script can be used in CI/CD pipelines to prepare the environment automatically, run tests, and deploy the container.
 
-# ## Key advantages:
+### # ## Key advantages:
 
 Consistency: All environments use the same Python packages and Docker configuration.
 
