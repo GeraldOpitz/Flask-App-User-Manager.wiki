@@ -22,10 +22,10 @@
 
 > id (int, PK), name (str), email (str), role (str)
 
-#Templates
+* Templates
 
-* templates/base.html: layout
+> templates/base.html: layout
 
-* templates/list_users.html: list view
+> templates/list_users.html: list view
 
-* templates/create_user.html, edit_user.html: forms
+> templates/create_user.html, edit_user.html: forms
