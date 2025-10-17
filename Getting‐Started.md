@@ -6,37 +6,27 @@
 
 * Docker & Docker Compose
 
-# Local Setup
+## Installation and Setup
 
-## 1) Clone
-git clone https://github.com/GeraldOpitz/User-manager.git
-cd User-manager
+1. **Clone the repository**:
 
-## 2) Create & activate virtual env
-python -m venv .venv
-### Linux/macOS:
-source .venv/bin/activate
-### Windows (PowerShell):
-.venv\Scripts\Activate
+```bash
+git clone https://github.com/<your-username>/<your-repo>.git
+cd <your-repo>
+```
 
-## 3) Install dependencies
-pip install -r requirements.txt
+2. Run the setup script:
+./setup.sh
+if you are using WSL you may need to run:
 
-## 4) Set environment variables
-### Linux/macOS:
-export FLASK_ENV=development
-export FLASK_APP=app.py
-### Windows (PowerShell):
-$env:FLASK_ENV="development"
-$env:FLASK_APP="app.py"
+```bash
+sudo apt update && sudo apt install dos2unix -y 
+dos2unix setup.sh
+```
 
-## 5) Run the app
-flask run --port 5000 
-or
-python app.py
+4. Open the container in Docker Desktop and visit http://127.0.0.1:5000
+ in your browser.
 
-## 6) Open in browser
-http://localhost:5000
 
 
 
