@@ -86,7 +86,7 @@ Runs the container in detached mode (-d) for background execution.
 
 Ensures the application environment is consistent for development and CI/CD pipelines.
 
-CI/CD Implications
+## CI/CD Implications
 
 This script can be used in CI/CD pipelines to prepare the environment automatically, run tests, and deploy the container.
 
