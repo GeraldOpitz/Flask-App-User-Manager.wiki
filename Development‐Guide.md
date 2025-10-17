@@ -9,9 +9,6 @@ This guide covers environment setup, commands, code style, branching, commits, r
 | Name           | Meaning                                     | Default       | Example                                                |
 |----------------|---------------------------------------------|---------------|--------------------------------------------------------|
 | `FLASK_APP`    | Flask entrypoint                            | `app.py`      | `export FLASK_APP=app.py`                              |
-| `DATABASE_URL` | SQLAlchemy URI (overrides local SQLite)     | *(empty)*     | `export DATABASE_URL=sqlite:///users.db`               |
-
-> When `DATABASE_URL` is empty, a local SQLite file (e.g., `users.db`) is created on first run.
 
 ---
 
