@@ -1,7 +1,7 @@
 # Troubleshooting & FAQ
 
 Common problems and quick fixes for the **User Manager (Flask)** app.  
-See also: [[Getting-Started]] · [[Development-Guide]] · [[Architecture]] · [[Testing]] · [[Docker-and-Deployment]] · [[CI-CD]]
+See also: [[Getting-Started]] · [[Development‐Guide]] · [[Architecture]] · [[Testing]] · [[Docker-and-Deployment]] · [[CI-CD]]
 
 
 ---
