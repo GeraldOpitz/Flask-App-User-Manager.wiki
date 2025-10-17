@@ -32,4 +32,4 @@ To get started with the project, check the other wiki sections:
 - [CI CD](https://github.com/GeraldOpitz/Flask-App-User-Manager/wiki/CI-CD) - Explanation of the continuous integration and deployment setup, including automated environment setup, testing, and Docker.
 - [Docker‐and‐Deployment](https://github.com/GeraldOpitz/Flask-App-User-Manager/wiki/Docker‐and‐Deployment) - Guide for building Docker images, running containers, and deploying the application.
 - [Testing](https://github.com/GeraldOpitz/Flask-App-User-Manager/wiki/Testing) - Instructions for running unit tests, integration tests, and using pytest.
-- [Troubleshooting & FAQ](https://github.com/GeraldOpitz/Flask-App-User-Manager/wiki/Troubleshooting-&-FAQ) - Common issues, error explanations, and solutions for developers.
+
