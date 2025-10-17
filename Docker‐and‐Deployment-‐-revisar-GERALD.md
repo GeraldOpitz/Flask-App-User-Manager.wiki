@@ -11,7 +11,3 @@ This page explains how to containerize and deploy the **User Manager (Flask)** a
 
 ---
 
-## 2) .dockerignore
-
-Create a `.dockerignore` to keep images small and builds fast:
-
