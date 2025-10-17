@@ -15,7 +15,7 @@ The `setup.sh` script performs the following steps:
 #!/bin/bash
 set -e
 
-1. Create a Virtual Environment
+## 1. Create a Virtual Environment
 
 If a virtual environment does not exist, the script creates one:
 
@@ -29,7 +29,7 @@ Uses Python 3 to create a virtual environment in the .venv directory.
 
 Ensures that dependencies are isolated from the system Python installation.
 
-2. Activate the Virtual Environment
+## 2. Activate the Virtual Environment
 
 The script activates the virtual environment:
 
@@ -46,7 +46,7 @@ Works on both Linux/WSL (.venv/bin/activate) and Windows (.venv/Scripts/activate
 
 Activating the venv ensures that pip installs dependencies locally.
 
-3. Install Dependencies
+## 3. Install Dependencies
 
 Dependencies are installed from requirements.txt:
 
@@ -58,7 +58,7 @@ Ensures the latest version of pip is used.
 
 Installs all required packages (e.g., Flask, Flask-SQLAlchemy, pytest).
 
-4. Run Tests
+## 4. Run Tests
 
 The script runs automated tests to verify the setup:
 
@@ -73,7 +73,7 @@ Ignores warnings for cleaner output.
 
 If tests fail, the script continues, but logs a message.
 
-5. Start Docker Container
+## 5. Start Docker Container
 
 Finally, the script builds and starts the Docker container:
 
