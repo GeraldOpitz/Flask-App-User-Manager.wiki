@@ -33,7 +33,7 @@ You should see the User Manager running inside the Docker container.
 
 Press CTRL+C in the terminal where Docker Compose is running, or run:
 
-docker-compose down
+`docker-compose down`
 
 
 This stops and removes the container.
