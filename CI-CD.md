@@ -21,11 +21,13 @@ set -e
 
 If a virtual environment does not exist, the script creates one:
 
+```bash
 if [ ! -d ".venv" ]; then
     python3 -m venv .venv
 else
     echo "Virtual environment already exists."
 fi
+```
 
 Uses Python 3 to create a virtual environment in the .venv directory.
 
@@ -35,6 +37,7 @@ Ensures that dependencies are isolated from the system Python installation.
 
 The script activates the virtual environment:
 
+```bash
 if [ -f ".venv/bin/activate" ]; then
     source .venv/bin/activate
 elif [ -f ".venv/Scripts/activate" ]; then
@@ -43,6 +46,7 @@ else
     echo "Could not find virtual environment activation script."
     exit 1
 fi
+```
 
 Works on both Linux/WSL (.venv/bin/activate) and Windows (.venv/Scripts/activate).
 
@@ -52,9 +56,8 @@ Activating the venv ensures that pip installs dependencies locally.
 
 Dependencies are installed from requirements.txt:
 
-pip install --upgrade pip
-pip install -r requirements.txt
-
+`pip install --upgrade pip`
+`pip install -r requirements.txt`
 
 Ensures the latest version of pip is used.
 
