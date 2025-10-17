@@ -57,6 +57,7 @@ Activating the venv ensures that pip installs dependencies locally.
 Dependencies are installed from requirements.txt:
 
 `pip install --upgrade pip`
+
 `pip install -r requirements.txt`
 
 Ensures the latest version of pip is used.
@@ -67,7 +68,7 @@ Installs all required packages (e.g., Flask, Flask-SQLAlchemy, pytest).
 
 The script runs automated tests to verify the setup:
 
-pytest tests/ --maxfail=1 --disable-warnings -q || echo "Some tests failed"
+`pytest tests/ --maxfail=1 --disable-warnings -q || echo "Some tests failed"`
 
 
 Uses pytest to execute tests in the tests/ directory.
@@ -82,8 +83,7 @@ If tests fail, the script continues, but logs a message.
 
 Finally, the script builds and starts the Docker container:
 
-docker compose up --build -d
-
+`docker compose up --build -d`
 
 Uses Docker Compose to build the application container.
 
