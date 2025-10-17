@@ -8,6 +8,7 @@ This page explains how to set up, write, run, and extend unit tests for the **Us
 
 - Fast, isolated, repeatable tests
 - Clear failure messages
+- ≥ 80% coverage target (course goal)
 - CI-friendly (non-interactive, deterministic)
 
 ---
@@ -15,6 +16,7 @@ This page explains how to set up, write, run, and extend unit tests for the **Us
 ## Test Stack
 
 - **pytest** — test runner
+- **pytest-cov** — coverage
 - **Flask test client** — request/response testing
 - **Temporary SQLite DB** — data isolation per test session/case
 
