@@ -8,7 +8,6 @@ This page explains how to set up, write, run, and extend unit tests for the **Us
 
 - Fast, isolated, repeatable tests
 - Clear failure messages
-- ≥ 80% coverage target (course goal)
 - CI-friendly (non-interactive, deterministic)
 
 ---
