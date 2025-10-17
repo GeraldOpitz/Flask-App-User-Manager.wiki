@@ -8,8 +8,7 @@ You can run the **User Manager** app using Docker and Docker Compose with just a
 
 Make sure you have **Docker** and **Docker Compose** installed, then run:
 
-'''bash
-docker-compose up --build
+`docker-compose up --build`
 
 This will:
 
