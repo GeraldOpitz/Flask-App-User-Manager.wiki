@@ -8,7 +8,6 @@ This guide covers environment setup, commands, code style, branching, commits, r
 
 | Name           | Meaning                                     | Default       | Example                                                |
 |----------------|---------------------------------------------|---------------|--------------------------------------------------------|
-| `FLASK_ENV`    | Flask environment (`development`/`production`) | `development` | `export FLASK_ENV=development`                         |
 | `FLASK_APP`    | Flask entrypoint                            | `app.py`      | `export FLASK_APP=app.py`                              |
 | `DATABASE_URL` | SQLAlchemy URI (overrides local SQLite)     | *(empty)*     | `export DATABASE_URL=sqlite:///users.db`               |
 
