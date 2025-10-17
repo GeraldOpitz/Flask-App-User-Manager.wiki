@@ -1,26 +1,29 @@
-# Architecture
+# Development Guide
 
-This document explains the system design of the **User Manager (Flask)** app: layers, components, data model, request flow, configuration, and cross-cutting concerns (logging, errors, security).
+This guide covers environment setup, commands, code style, branching, commits, reviews, and everyday workflows for the **User Manager (Flask)** project.
 
 ---
 
-## High-Level Overview
+## Environment Variables
 
-- **Framework:** Flask (lightweight WSGI micro-framework)
-- **Views:** Jinja2 templates (server-side rendered HTML)
-- **Data Access:** SQLAlchemy ORM
-- **Database:** SQLite (default, file-based). Can be swapped via `DATABASE_URL`.
-- **Assets:** `/static` (CSS/JS)
-- **Tests:** `pytest` with Flask test client
+| Name           | Meaning                                     | Default       | Example                                                |
+|----------------|---------------------------------------------|---------------|--------------------------------------------------------|
+| `FLASK_ENV`    | Flask environment (`development`/`production`) | `development` | `export FLASK_ENV=development`                         |
+| `FLASK_APP`    | Flask entrypoint                            | `app.py`      | `export FLASK_APP=app.py`                              |
+| `DATABASE_URL` | SQLAlchemy URI (overrides local SQLite)     | *(empty)*     | `export DATABASE_URL=sqlite:///users.db`               |
 
-### Component Diagram (Mermaid)
+> When `DATABASE_URL` is empty, a local SQLite file (e.g., `users.db`) is created on first run.
 
+---
 
-flowchart LR
-  Browser[Browser] -->|HTTP| Flask[Flask App (app.py)]
-  Flask --> Routes[Routes / Controllers]
-  Routes --> Services[Service / Business Logic]
-  Services --> ORM[(SQLAlchemy ORM)]
-  ORM --> DB[(SQLite or other RDBMS)]
-  Routes --> Templates[Jinja2 Templates]
-  Templates --> Browser
+## Common Commands
+
+> Run these from the repository root.
+
+### Virtual Environment
+```bash
+python -m venv .venv
+# Linux/macOS
+source .venv/bin/activate
+# Windows (PowerShell)
+.venv\Scripts\Activate.ps1
