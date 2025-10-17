@@ -15,7 +15,7 @@ This document explains the system design of the **User Manager (Flask)** app: la
 
 ### Component Diagram (Mermaid)
 
-```mermaid
+
 flowchart LR
   Browser[Browser] -->|HTTP| Flask[Flask App (app.py)]
   Flask --> Routes[Routes / Controllers]
